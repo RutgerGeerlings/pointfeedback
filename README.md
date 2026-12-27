@@ -67,12 +67,13 @@ Navigate to `/dashboard` or `/settings` to see page-scoped feedback filtering. T
 
 ## Installation
 
+The package is not on npm at the moment, so do not install it by name: anyone could publish something under it.
+Build it from this repository and install the tarball:
+
 ```bash
-npm install pointfeedback
-# or
-yarn add pointfeedback
-# or
-pnpm add pointfeedback
+npm install && npm run build && npm pack
+# then, in your app:
+npm install /path/to/pointfeedback-1.0.0.tgz
 ```
 
 ## Quick Start
