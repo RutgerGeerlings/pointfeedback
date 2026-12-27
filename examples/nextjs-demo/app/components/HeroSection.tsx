@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useWindowSize, useCopyToClipboard } from "./hooks";
 
-const installCmd = "npm install pointfeedback";
+const installCmd = "npm install ./pointfeedback-1.0.0.tgz";
 
 export default function HeroSection() {
   const { isMobile } = useWindowSize();
